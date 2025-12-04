@@ -1,0 +1,11 @@
+[00:00:05] AGENT: Organon Safety Team, this is Sarah.
+[00:00:08] CALLER: Hi, I need to report a side effect for my birth control implant. The Nexplanon.
+[00:00:14] AGENT: Okay, I can take that report. Can I get your initials and age?
+[00:00:18] CALLER: It's T.R. and I'm 29.
+[00:00:21] AGENT: Thank you T.R. When was the implant inserted?
+[00:00:25] CALLER: June 15th of this year. And honestly, I hate it.
+[00:00:30] AGENT: I'm sorry to hear that. What side effect are you experiencing?
+[00:00:34] CALLER: It's the weight. I have gained literally 25 pounds since June. I haven't changed my diet, I go to the gym, but the scale just keeps going up. My doctor said it "might" be water retention, but this is ridiculous. It's definitely the implant.
+[00:00:50] AGENT: I understand. 25 pounds weight gain since insertion. Any other symptoms? Mood changes or acne?
+[00:00:58] CALLER: No, just the weight. I'm getting it taken out next week.
+[00:01:02] AGENT: Okay, I have documented the weight increase and your plan for removal.

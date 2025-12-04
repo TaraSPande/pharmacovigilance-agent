@@ -1,0 +1,9 @@
+[00:00:02] AGENT: Roche Pharmacovigilance.
+[00:00:04] CALLER: Hi, yeah, I'm calling about my son. He's on that acne pill, Accutane. Isotretinoin.
+[00:00:10] AGENT: Okay, I can help with that. What seems to be the problem?
+[00:00:14] CALLER: well, his skin looks great, but his eyes are incredibly dry. He can't even wear his contacts anymore. It's like sandpaper.
+[00:00:22] AGENT: Dry eyes, noted. Anything else?
+[00:00:25] CALLER: Yeah, and honestly... his mood is weird. He's been really snappy and down lately. I read online that this drug can cause depression? I'm worried about that.
+[00:00:35] AGENT: I see. How long has he been taking it?
+[00:00:38] CALLER: About 4 months now. 40 milligrams I think.
+[00:00:42] AGENT: Okay, I will document both the ocular issues and the mood changes.

@@ -1,0 +1,9 @@
+[00:00:00] AGENT: Pfizer Safety Line, this is Alex speaking.
+[00:00:05] CALLER: Hi, my name is Linda, I'm a nurse practitioner at Green Valley Clinic.
+[00:00:10] AGENT: Hello Linda. Are you calling to report an adverse event?
+[00:00:13] CALLER: Yes, for a patient, Mr. Arthur Dent. He started taking Zoloft 50mg for depression on October 1st.
+[00:00:22] AGENT: Okay, Zoloft 50mg, start date October 1st. What is the event?
+[00:00:28] CALLER: Well, about two weeks in, around October 15th, he started complaining of this constant ringing in his ears. Tinnitus. He's never had ear issues before. He wants to know if the Zoloft caused it.
+[00:00:40] AGENT: Okay, ringing in ears. Is he taking anything else?
+[00:00:44] CALLER: Just a multivitamin. We haven't stopped the Zoloft yet because his mood is better, but the ringing is driving him crazy.
+[00:00:52] AGENT: Understood. I will log this report.

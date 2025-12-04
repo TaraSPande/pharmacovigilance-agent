@@ -1,0 +1,8 @@
+[00:00:05] OPERATOR: BMS Medical Information, how may I direct your call?
+[00:00:08] CALLER: This is Dr. Gupta from Mercy ER. I need to report a severe GI bleed for a patient on Eliquis.
+[00:00:15] OPERATOR: I can take that report. Go ahead.
+[00:00:18] CALLER: Patient is a 72-year-old female, Initials M.K. She's been on Apixaban 5mg BID for A-Fib since August.
+[00:00:28] CALLER: She came in last night with melena and hypotension. Hemoglobin dropped to 6.2. We had to transfuse 2 units of PRBCs.
+[00:00:38] OPERATOR: Did you administer a reversal agent?
+[00:00:40] CALLER: Yes, we gave Andexxa. Bleeding has stopped, but obviously, we have discontinued the Eliquis permanently.
+[00:00:48] OPERATOR: Okay, recorded as a serious event, hospitalization required. Thank you, Doctor.

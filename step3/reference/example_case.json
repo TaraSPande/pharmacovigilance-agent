@@ -1,0 +1,197 @@
+{
+        "case_safety_id": "US-APHARMA-8744554B",
+        "worldwide_unique_id": "US-APHARMA-8744554B",
+        "message_id": "21ec1492-3aea-4069-a2ab-08002b30309d",
+        "creation_time": "20140714151617-0500",
+        "first_received_date": "20220614101010-0500",
+        "most_recent_info_date": "20220614101010-0500",
+        "narrative": "Case Narrative Including Clinical Course, Therapeutic Measures, Outcome and Additional Relevant Information",
+        "receiver_id": "CDER",
+        "sender_id": "4567AB89012",
+        "report_type": "Spontaneous report",
+        "report_type_code": "1",
+        "expedited": true,
+        "combination_product": false,
+        "additional_documents": false,
+        "reporter_comments": "Reporter Comments",
+        "sender_comments": "Sender Comments",
+        
+        "patient": {
+            "initials": "JD",
+            "gender": "Male",
+            "gender_code": "1",
+            "birth_date": "20010615",
+            "age_at_onset": {"value": 48, "unit": "a"},
+            "age_group": {"code": "5", "display": "Adult"},
+            "races": [
+                {"code": "C41260", "display": "Asian"},
+                {"code": "C41219", "display": "Native Hawaiian or Other Pacific Islander"}
+            ],
+            "ethnicity": {"code": "C41222", "display": "Not Hispanic or Latino"},
+            "medical_history": "null",
+            "drug_history": [
+                {"name": "CureAll", "ndc_code": "59762-2858"}
+            ],
+            "reactions": [
+                {
+                    "id": "154eb889-958b-45f2-a02f-42d4d6f4657f",
+                    "meddra_code": "10027940",
+                    "meddra_version": "25.0",
+                    "start_date": "20141010",
+                    "country": "US",
+                    "reported_term": "THROMBOSE VEINEUSE PROFONDE",
+                    "term_highlighted": "3",
+                    "seriousness": {
+                        "death": null,
+                        "life_threatening": null,
+                        "hospitalization": null,
+                        "disability": true,
+                        "congenital_anomaly": null,
+                        "other_important": true
+                    },
+                    "outcome": {"code": "3", "display": "not recovered/not resolved/ongoing"}
+                },
+                {
+                    "id": "154eb889-958b-45f2-a02f-42d4d6f4555f",
+                    "meddra_code": "10009896",
+                    "meddra_version": "25.0",
+                    "start_date": "20141010",
+                    "country": "US",
+                    "reported_term": "COLITE ISCHEMIQUE",
+                    "term_highlighted": "3",
+                    "seriousness": {
+                        "death": null,
+                        "life_threatening": null,
+                        "hospitalization": null,
+                        "disability": null,
+                        "congenital_anomaly": null,
+                        "other_important": true
+                    },
+                    "outcome": {"code": "1", "display": "recovered/resolved"}
+                }
+            ],
+            "drugs": [
+                {
+                    "id": "68d6f5ce-3b3b-45c7-92dd-69e06730c3a9",
+                    "name": "Drug A",
+                    "ndc_code": "59762-2858",
+                    "ndc_version": "201411011202",
+                    "authorization": {
+                        "number": "NDA012345",
+                        "holder": "Big Pharma A Drug",
+                        "country": "US"
+                    },
+                    "ingredients": ["Ingredient A"],
+                    "characterization": {"code": "1", "display": "Suspect"},
+                    "dosage": {
+                        "route": {"code": "001", "display": "Oral", "text": "Oral"},
+                        "lot_number": "UNKNOWN"
+                    },
+                    "indication": {"text": "Embolism venous"},
+                    "action_taken": "0"
+                },
+                {
+                    "id": "59d6f5ce-3b3b-45c7-92dd-69e06730c2b7",
+                    "name": "Drug B",
+                    "ndc_code": "894444-28525-765",
+                    "ndc_version": "201411011202",
+                    "authorization": {
+                        "number": "NDA012567",
+                        "holder": "Big Pharma B Drug",
+                        "country": "US"
+                    },
+                    "ingredients": ["Ingredient B"],
+                    "characterization": {"code": "1", "display": "Suspect"}
+                },
+                {
+                    "id": "40d6f5ce-3b3b-45c7-92dd-69e06730c2b6",
+                    "name": "Drug C",
+                    "authorization": {
+                        "holder": "Big Pharma C Drug"
+                    },
+                    "characterization": {"code": "2", "display": "Concomitant"}
+                }
+            ]
+        },
+        
+        "drugs": [
+            {
+                "id": "68d6f5ce-3b3b-45c7-92dd-69e06730c3a9",
+                "characterization": {"code": "1", "display": "Suspect"}
+            },
+            {
+                "id": "59d6f5ce-3b3b-45c7-92dd-69e06730c2b7",
+                "characterization": {"code": "1", "display": "Suspect"}
+            },
+            {
+                "id": "40d6f5ce-3b3b-45c7-92dd-69e06730c2b6",
+                "characterization": {"code": "2", "display": "Concomitant"}
+            }
+        ],
+        
+        "causality_assessments": [
+            {
+                "reaction_id": "154eb889-958b-45f2-a02f-42d4d6f4657f",
+                "drug_id": "68d6f5ce-3b3b-45c7-92dd-69e06730c3a9",
+                "result": "Not Suspected",
+                "method": "Global Introspection",
+                "source": "PHARMACEUTICAL COMPANY"
+            },
+            {
+                "reaction_id": "154eb889-958b-45f2-a02f-42d4d6f4555f",
+                "drug_id": "68d6f5ce-3b3b-45c7-92dd-69e06730c3a9",
+                "result": "Suspected",
+                "method": "Global Introspection",
+                "source": "PRIMARY SOURCE REPORTER"
+            },
+            {
+                "reaction_id": "154eb889-958b-45f2-a02f-42d4d6f4555f",
+                "drug_id": "59d6f5ce-3b3b-45c7-92dd-69e06730c2b7",
+                "result": "Not Suspected",
+                "method": "Global Introspection",
+                "source": "PHARMACEUTICAL COMPANY"
+            },
+            {
+                "reaction_id": "154eb889-958b-45f2-a02f-42d4d6f4657f",
+                "drug_id": "59d6f5ce-3b3b-45c7-92dd-69e06730c2b7",
+                "result": "Not Suspected",
+                "method": "Global Introspection",
+                "source": "PRIMARY SOURCE REPORTER"
+            }
+        ],
+        
+        "reporter": {
+            "title": "Doctor",
+            "given_name": "Roger",
+            "family_name": "Robertson",
+            "qualification": {"code": "1", "display": "Physician"},
+            "address": {
+                "street": "13 Elm St.",
+                "city": "Metropolis",
+                "state": "UT",
+                "zip": "65498"
+            },
+            "phone": "6102227777",
+            "email": "alladdresses@site.com",
+            "country": "US"
+        },
+        
+        "sender": {
+            "type_code": "1",
+            "organization": "Big Pharma Drug",
+            "department": "Management",
+            "title": "Mr",
+            "given_name": "Charles Castile",
+            "family_name": "Conner",
+            "address": {
+                "street": "49 Main St. Building 2030A",
+                "city": "Anytown",
+                "state": "CT",
+                "zip": "23456"
+            },
+            "phone": "6108887766",
+            "fax": "6109991122",
+            "email": "emailAddress@company.com",
+            "country": "US"
+        }
+    }

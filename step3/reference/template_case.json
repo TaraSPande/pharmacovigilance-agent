@@ -1,0 +1,128 @@
+{
+        "case_safety_id": "OPTIONAL",
+        "worldwide_unique_id": "OPTIONAL",
+        "message_id": "OPTIONAL",
+        "creation_time": "OPTIONAL",
+        "first_received_date": "OPTIONAL",
+        "most_recent_info_date": "OPTIONAL",
+        "narrative": "OPTIONAL",
+        "receiver_id": "OPTIONAL",
+        "sender_id": "OPTIONAL",
+        "report_type": "REQUIRED",
+        "report_type_code": "REQUIRED",
+        "expedited": "OPTIONAL",
+        "combination_product": "REQUIRED",
+        "additional_documents": "OPTIONAL",
+        "reporter_comments": "OPTIONAL",
+        "sender_comments": "OPTIONAL",
+        
+        "patient": {
+            "initials": "OPTIONAL",
+            "gender": "OPTIONAL",
+            "gender_code": "OPTIONAL",
+            "birth_date": "REQUIRED",
+            "age_at_onset": {"value": "OPTIONAL", "unit": "OPTIONAL"},
+            "age_group": {"code": "OPTIONAL", "display": "OPTIONAL"},
+            "races": [
+                {"code": "REQUIRED", "display": "OPTIONAL"}
+            ],
+            "ethnicity": {"code": "REQUIRED", "display": "OPTIONAL"},
+            "medical_history": "OPTIONAL",
+            "drug_history": [
+                {"name": "OPTIONAL", "ndc_code": "OPTIONAL"}
+            ],
+            "reactions": [
+                {
+                    "id": "REQUIRED",
+                    "meddra_code": "OPTIONAL",
+                    "meddra_version": "OPTIONAL",
+                    "start_date": "OPTIONAL",
+                    "country": "OPTIONAL",
+                    "reported_term": "OPTIONAL",
+                    "term_highlighted": "OPTIONAL",
+                    "seriousness": {
+                        "death": "OPTIONAL",
+                        "life_threatening": "OPTIONAL",
+                        "hospitalization": "OPTIONAL",
+                        "disability": "OPTIONAL",
+                        "congenital_anomaly": "OPTIONAL",
+                        "other_important": "OPTIONAL"
+                    },
+                    "outcome": {"code": "OPTIONAL", "display": "OPTIONAL"}
+                }
+            ],
+            "drugs": [
+                {
+                    "id": "REQUIRED",
+                    "name": "OPTIONAL",
+                    "ndc_code": "OPTIONAL",
+                    "ndc_version": "OPTIONAL",
+                    "authorization": {
+                        "number": "OPTIONAL",
+                        "holder": "OPTIONAL",
+                        "country": "OPTIONAL"
+                    },
+                    "ingredients": ["OPTIONAL"],
+                    "characterization": {"code": "REQUIRED", "display": "REQUIRED"},
+                    "dosage": {
+                        "route": {"code": "OPTIONAL", "display": "OPTIONAL", "text": "OPTIONAL"},
+                        "lot_number": "OPTIONAL"
+                    },
+                    "indication": {"text": "OPTIONAL"},
+                    "action_taken": "OPTIONAL"
+                }
+            ]
+        },
+        
+        "drugs": [
+            {
+                "id": "REQUIRED",
+                "characterization": {"code": "REQUIRED", "display": "REQUIRED"}
+            }
+        ],
+        
+        "causality_assessments": [
+            {
+                "reaction_id": "REQUIRED",
+                "drug_id": "REQUIRED",
+                "result": "OPTIONAL",
+                "method": "OPTIONAL",
+                "source": "OPTIONAL"
+            }
+        ],
+        
+        "reporter": {
+            "title": "OPTIONAL",
+            "given_name": "REQUIRED",
+            "family_name": "REQUIRED",
+            "qualification": {"code": "REQUIRED", "display": "REQUIRED"},
+            "address": {
+                "street": "REQUIRED",
+                "city": "REQUIRED",
+                "state": "REQUIRED",
+                "zip": "REQUIRED"
+            },
+            "phone": "REQUIRED",
+            "email": "REQUIRED",
+            "country": "OPTIONAL"
+        },
+        
+        "sender": {
+            "type_code": "OPTIONAL",
+            "organization": "OPTIONAL",
+            "department": "REQUIRED",
+            "title": "REQUIRED",
+            "given_name": "REQUIRED",
+            "family_name": "REQUIRED",
+            "address": {
+                "street": "REQUIRED",
+                "city": "REQUIRED",
+                "state": "REQUIRED",
+                "zip": "REQUIRED"
+            },
+            "phone": "REQUIRED",
+            "fax": "REQUIRED",
+            "email": "REQUIRED",
+            "country": "REQUIRED"
+        }
+    }
